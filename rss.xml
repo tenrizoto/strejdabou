@@ -19,8 +19,17 @@
       type="application/rss+xml"
     />
 
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
 
+    <item>
+      <title>Harry Potter se vrátil do Bradavic. Jenže zatím bez kouzla, které bych od HBO čekal</title>
+      <link>https://www.strejdabou.cz/clanek/harry-potter-se-vratil-do-bradavic-hbo/</link>
+      <guid isPermaLink="true">https://www.strejdabou.cz/clanek/harry-potter-se-vratil-do-bradavic-hbo/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Kino, televize a video</category>
+      <description>První dva díly seriálového Harryho Pottera slibují víc prostoru pro Bradavice. Zatím ale HBO nabízí spíš bezpečné převyprávění než novou kouzelnickou velkolepost.</description>
+      <enclosure url="https://www.strejdabou.cz/clanek/harry-potter-se-vratil-do-bradavic-hbo/hphbo1.png" type="image/png" />
+    </item>
     <item>
       <title>Hackeři nevypnuli český eGovernment. Stát vypnul sám sebe — a udělal správně</title>
       <link>https://www.strejdabou.cz/clanek/hackeri-nevypli-cesky-egovernment/</link>
